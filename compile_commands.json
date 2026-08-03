@@ -1,0 +1,16 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-std=c++17",
+      "-pthread",
+      "-o",
+      "test",
+      "Soundex.cpp"
+    ],
+    "directory": "/home/phyw/Documents/Projs/C++/TDD/cpp_book",
+    "file": "/home/phyw/Documents/Projs/C++/TDD/cpp_book/Soundex.cpp",
+    "output": "/home/phyw/Documents/Projs/C++/TDD/cpp_book/test"
+  }
+]
